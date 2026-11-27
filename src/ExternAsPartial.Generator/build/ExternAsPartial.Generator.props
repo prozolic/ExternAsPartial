@@ -1,0 +1,6 @@
+﻿<Project>
+  <!-- Imported automatically by projects that reference the package. Allows interceptors in the generated namespace. -->
+  <PropertyGroup>
+    <InterceptorsNamespaces>$(InterceptorsNamespaces);ExternAsPartial.Generated</InterceptorsNamespaces>
+  </PropertyGroup>
+</Project>

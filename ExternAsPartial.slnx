@@ -1,0 +1,8 @@
+﻿<Solution>
+  <Folder Name="/sandbox/">
+    <Project Path="sandbox/ExternAsPartial.Sandbox/ExternAsPartial.Sandbox.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/ExternAsPartial.Generator/ExternAsPartial.Generator.csproj" />
+  </Folder>
+</Solution>

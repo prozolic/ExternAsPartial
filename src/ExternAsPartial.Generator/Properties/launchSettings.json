@@ -1,0 +1,8 @@
+﻿{
+  "profiles": {
+    "Debug Generator (Sandbox)": {
+      "commandName": "DebugRoslynComponent",
+      "targetProject": "..\\..\\sandbox\\ExternAsPartial.Sandbox\\ExternAsPartial.Sandbox.csproj"
+    }
+  }
+}
